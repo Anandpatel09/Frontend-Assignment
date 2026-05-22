@@ -1,9 +1,9 @@
 import React from "react";
 import { ArrowLeft } from "lucide-react";
 import Header from "./Component/Header";
-import BillingForm from "./BillingForm";
-import PlanCard from "./PlanCard";
-import CouponCard from "./CouponCard";
+import BillingForm from "./Component/BillingForm";
+import PlanCard from "./Component/PlanCard";
+import CouponCard from "./Component/CouponCard";
 
 function App() {
   return (
