@@ -496,7 +496,7 @@ p {
   margin-top: 23px;
 }
 
-/* @media (max-width: 940px) {
+@media (max-width: 940px) {
   .page {
     margin-top: 0;
   }
@@ -555,4 +555,4 @@ p {
     flex-direction: column;
     gap: 10px;
   }
-} */
+}
