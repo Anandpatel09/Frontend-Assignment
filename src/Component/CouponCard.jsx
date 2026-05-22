@@ -1,6 +1,6 @@
 import React from "react";
 import { WalletCards, Tag, ChevronDown } from "lucide-react";
-import Coupon from "./Coupon";
+import Coupon from "./Component/Coupon";
 
 function CouponCard() {
   return (

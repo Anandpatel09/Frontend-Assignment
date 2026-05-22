@@ -1,6 +1,6 @@
 import React from "react";
 import { ArrowLeft } from "lucide-react";
-import Header from "./Header";
+import Header from "./Component/Header";
 import BillingForm from "./BillingForm";
 import PlanCard from "./PlanCard";
 import CouponCard from "./CouponCard";
